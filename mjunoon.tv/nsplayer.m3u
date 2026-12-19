@@ -3,252 +3,252 @@
     "name": "Madani Channel HD",
     "link": "https://cdn5.mjunoon.tv:8087/web/Madni-121/playlist.m3u8",
     "logo": "https://www.mjunoon.tv/uploads/categories/new/Madni-TV-mjunoon.png",
-    "cookie": "wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTkvMjAyNiAxMToxNDozMyBBTSZoYXNoX3ZhbHVlPUMyN2d1US9YdjFNVlRjdzhVbHdieUE9PSZ2YWxpZG1pbnV0ZXM9MQ==",
+    "cookie": "wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTkvMjAyNiA0OjE2OjAyIFBNJmhhc2hfdmFsdWU9VnRsQ1hLcjZ6L21wd2xxQmEyaHA3dz09JnZhbGlkbWludXRlcz0x",
     "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
   },
   {
     "name": "Saudi Quran Makkah TV HD",
     "link": "https://cdn5.mjunoon.tv:8087/web/SaudiQuran-142/playlist.m3u8",
     "logo": "https://www.mjunoon.tv/uploads/categories/new/Quran-Tv-mjunoon.png",
-    "cookie": "wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTkvMjAyNiAxMToxNDozNCBBTSZoYXNoX3ZhbHVlPU1yZ3dmdUZzQW0ycnpzbGlmcUZ0ZkE9PSZ2YWxpZG1pbnV0ZXM9MQ==",
+    "cookie": "wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTkvMjAyNiA0OjE2OjAzIFBNJmhhc2hfdmFsdWU9eUpYcGRlVkd0NjdPSlhkTXliNWtqZz09JnZhbGlkbWludXRlcz0x",
     "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
   },
   {
     "name": "Saudi Sunnah Madinah TV HD",
     "link": "https://cdn5.mjunoon.tv:8087/web/SaudiSunnah-141/playlist.m3u8",
     "logo": "https://www.mjunoon.tv/uploads/categories/new/Sunnah-TV-mjunoon.png",
-    "cookie": "wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTkvMjAyNiAxMToxNDozNSBBTSZoYXNoX3ZhbHVlPU1hTXpjeU01ak40WGErSjJ0VnU5V2c9PSZ2YWxpZG1pbnV0ZXM9MQ==",
+    "cookie": "wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTkvMjAyNiA0OjE2OjA1IFBNJmhhc2hfdmFsdWU9V091dUxkOHVPK2pJUUF5Mm4vdEVZdz09JnZhbGlkbWludXRlcz0x",
     "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
   },
   {
     "name": "TRT World",
     "link": "https://cdn5.mjunoon.tv:8087/web/TRTENG-153/playlist.m3u8",
     "logo": "https://www.mjunoon.tv/uploads/categories/new/TRT-World-mjunoon.png",
-    "cookie": "wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTkvMjAyNiAxMToxNDozNyBBTSZoYXNoX3ZhbHVlPVFnNXprMUJ5MG5yREtnZGd6N0JGRnc9PSZ2YWxpZG1pbnV0ZXM9MQ==",
+    "cookie": "wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTkvMjAyNiA0OjE2OjA2IFBNJmhhc2hfdmFsdWU9aFlpdlRvamJkamtxTTRpc2RCTUgwUT09JnZhbGlkbWludXRlcz0x",
     "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
   },
   {
     "name": "Samaa TV",
     "link": "https://cdn5.mjunoon.tv:8087/web/SAMAA-173/playlist.m3u8",
     "logo": "https://www.mjunoon.tv/uploads/categories/new/samaa-tv-mjunoon.png",
-    "cookie": "wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTkvMjAyNiAxMToxNDozOCBBTSZoYXNoX3ZhbHVlPWtSZzd2YzRhZEE1dUsxTVhrSWM4Vmc9PSZ2YWxpZG1pbnV0ZXM9MQ==",
+    "cookie": "wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTkvMjAyNiA0OjE2OjA3IFBNJmhhc2hfdmFsdWU9RG92dldjZ0E2RnYrTndvQ1hjZ1RXZz09JnZhbGlkbWludXRlcz0x",
     "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
   },
   {
     "name": "URDU 1",
     "link": "https://cdn5.mjunoon.tv:8087/web/Urdu1-158-4/playlist.m3u8",
     "logo": "https://www.mjunoon.tv/uploads/categories/new/Urdu-1-mjunoon.png",
-    "cookie": "wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTkvMjAyNiAxMToxNDozOSBBTSZoYXNoX3ZhbHVlPUVMNW50bUY3ODhMa3htSlNCVEpPOUE9PSZ2YWxpZG1pbnV0ZXM9MQ==",
+    "cookie": "wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTkvMjAyNiA0OjE2OjA4IFBNJmhhc2hfdmFsdWU9M0F0MEtlc2V0b1I2czNyRGd5akx6Zz09JnZhbGlkbWludXRlcz0x",
     "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
   },
   {
     "name": "KTN News",
     "link": "https://cdn5.mjunoon.tv:8087/web/KTNNews-151/playlist.m3u8",
     "logo": "https://www.mjunoon.tv/uploads/categories/new/KTN-news-mjunoon.png",
-    "cookie": "wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTkvMjAyNiAxMToxNDo0MCBBTSZoYXNoX3ZhbHVlPVdCY1pqVW4zUXNGTElrWVFmL1hma0E9PSZ2YWxpZG1pbnV0ZXM9MQ==",
+    "cookie": "wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTkvMjAyNiA0OjE2OjA5IFBNJmhhc2hfdmFsdWU9QmdQbStoVEtlYW9RVVZCb3dQWnhWQT09JnZhbGlkbWludXRlcz0x",
     "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
   },
   {
     "name": "Cartoon Network",
     "link": "https://cdn5.mjunoon.tv:8087/web/cartoon-network-87/playlist.m3u8",
     "logo": "https://www.mjunoon.tv/uploads/categories/new/cartoon-network-logo-mjunoon.png",
-    "cookie": "wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTkvMjAyNiAxMToxNDo0MSBBTSZoYXNoX3ZhbHVlPVV1WG9QbUhLeStHNzFmQ01sWDdvdlE9PSZ2YWxpZG1pbnV0ZXM9MQ==",
+    "cookie": "wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTkvMjAyNiA0OjE2OjExIFBNJmhhc2hfdmFsdWU9cUhQZlhhdFR6anZILzFMd3lQYXdodz09JnZhbGlkbWludXRlcz0x",
     "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
   },
   {
     "name": "Abb Takk News",
     "link": "https://cdn5.mjunoon.tv:8087/web/AbbTakNews-133/playlist.m3u8",
     "logo": "https://www.mjunoon.tv/uploads/categories/new/Abb-Takk-mjunoon.png",
-    "cookie": "wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTkvMjAyNiAxMToxNDo0MyBBTSZoYXNoX3ZhbHVlPWZRcDNYOURvMGh5aWp4S281NUFFTGc9PSZ2YWxpZG1pbnV0ZXM9MQ==",
+    "cookie": "wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTkvMjAyNiA0OjE2OjEyIFBNJmhhc2hfdmFsdWU9OEFYOGtJWU13eG50Q1pteUdhNU1RZz09JnZhbGlkbWludXRlcz0x",
     "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
   },
   {
     "name": "ABN NEWS",
     "link": "https://cdn5.mjunoon.tv:8087/web/ABN-161/playlist.m3u8",
     "logo": "https://www.mjunoon.tv/uploads/categories/new/abn-news-live-mjunoon.png",
-    "cookie": "wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTkvMjAyNiAxMToxNDo0NCBBTSZoYXNoX3ZhbHVlPWhRLzczazdieCtzVSt5cVNFaTJlSEE9PSZ2YWxpZG1pbnV0ZXM9MQ==",
+    "cookie": "wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTkvMjAyNiA0OjE2OjEzIFBNJmhhc2hfdmFsdWU9Z2JUMXpFOEdyTk1OdmhNb0orOXlLZz09JnZhbGlkbWludXRlcz0x",
     "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
   },
   {
     "name": "News One",
     "link": "https://cdn5.mjunoon.tv:8087/web/NEWS1-128/playlist.m3u8",
     "logo": "https://www.mjunoon.tv/uploads/categories/new/News-one-mjunoon.png",
-    "cookie": "wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTkvMjAyNiAxMToxNDo0NSBBTSZoYXNoX3ZhbHVlPXdMeWQwamd1V1A4MGJvWmFZQkpuV1E9PSZ2YWxpZG1pbnV0ZXM9MQ==",
+    "cookie": "wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTkvMjAyNiA0OjE2OjE0IFBNJmhhc2hfdmFsdWU9V1kvN0ZLanp1NkdHclArN3ZEK2tyQT09JnZhbGlkbWludXRlcz0x",
     "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
   },
   {
     "name": "Lahore Rang News",
     "link": "https://cdn5.mjunoon.tv:8087/web/lhrrang-179/playlist.m3u8",
     "logo": "https://www.mjunoon.tv/uploads/categories/new/Lahore-Rang-mjunoon.png",
-    "cookie": "wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTkvMjAyNiAxMToxNDo0NiBBTSZoYXNoX3ZhbHVlPUlVYVJwcDVFTkxTbGdNanhseUFFa1E9PSZ2YWxpZG1pbnV0ZXM9MQ==",
+    "cookie": "wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTkvMjAyNiA0OjE2OjE2IFBNJmhhc2hfdmFsdWU9VjBtdTFUYWUxdWpCWVJDakJXeWRZQT09JnZhbGlkbWludXRlcz0x",
     "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
   },
   {
     "name": "NEO News",
     "link": "https://cdn5.mjunoon.tv:8087/web/Neo-110/playlist.m3u8",
     "logo": "https://www.mjunoon.tv/uploads/categories/new/Neo-News-logo-mjunoon.png",
-    "cookie": "wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTkvMjAyNiAxMToxNDo0NyBBTSZoYXNoX3ZhbHVlPWgzQkt1QVNjZkVkanY1d2lwLzdmVmc9PSZ2YWxpZG1pbnV0ZXM9MQ==",
+    "cookie": "wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTkvMjAyNiA0OjE2OjE3IFBNJmhhc2hfdmFsdWU9blliRWhLalpCbUxCaGgrN1pteUppUT09JnZhbGlkbWludXRlcz0x",
     "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
   },
   {
     "name": "CNN News",
     "link": "https://cdn5.mjunoon.tv:8087/web/cnn-86/playlist.m3u8",
     "logo": "https://www.mjunoon.tv/uploads/categories/new/cnn-news-logo-mjunoon.png",
-    "cookie": "wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTkvMjAyNiAxMToxNDo0OSBBTSZoYXNoX3ZhbHVlPS9pY0kvNnlNQSs0TUtjNEhCaERHSnc9PSZ2YWxpZG1pbnV0ZXM9MQ==",
+    "cookie": "wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTkvMjAyNiA0OjE2OjE4IFBNJmhhc2hfdmFsdWU9dmd6VFFPSkhOcHZQNnZNQUJUVWZOQT09JnZhbGlkbWludXRlcz0x",
     "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
   },
   {
     "name": "8XM",
     "link": "https://cdn5.mjunoon.tv:8087/web/8XM-131/playlist.m3u8",
     "logo": "https://www.mjunoon.tv/uploads/categories/new/8xm-mjunoon.png",
-    "cookie": "wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTkvMjAyNiAxMToxNDo1MCBBTSZoYXNoX3ZhbHVlPU9rNzBiSlUvRTc0SlI2WUFybC9vbXc9PSZ2YWxpZG1pbnV0ZXM9MQ==",
+    "cookie": "wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTkvMjAyNiA0OjE2OjE5IFBNJmhhc2hfdmFsdWU9dTRab0lvMzI3dHFna1IzbXkzVHUvZz09JnZhbGlkbWludXRlcz0x",
     "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
   },
   {
     "name": "TV One",
     "link": "https://cdn5.mjunoon.tv:8087/web/TV1-129/playlist.m3u8",
     "logo": "https://www.mjunoon.tv/uploads/categories/new/Tvone-mjunoon.png",
-    "cookie": "wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTkvMjAyNiAxMToxNDo1MSBBTSZoYXNoX3ZhbHVlPWs2TDRZbjdMUVBORHFwejMrSlJaS1E9PSZ2YWxpZG1pbnV0ZXM9MQ==",
+    "cookie": "wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTkvMjAyNiA0OjE2OjIxIFBNJmhhc2hfdmFsdWU9RzFmOEVTYVBDMzN4eUg3aWtyclZiZz09JnZhbGlkbWludXRlcz0x",
     "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
   },
   {
     "name": "Jalwa TV",
     "link": "https://cdn5.mjunoon.tv:8087/web/JalwaTV-135/playlist.m3u8",
     "logo": "https://www.mjunoon.tv/uploads/categories/new/Jalwa-mjunoon.png",
-    "cookie": "wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTkvMjAyNiAxMToxNDo1MiBBTSZoYXNoX3ZhbHVlPWlHSThqWW5sOEUvS0puNTFoQ1VuWlE9PSZ2YWxpZG1pbnV0ZXM9MQ==",
+    "cookie": "wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTkvMjAyNiA0OjE2OjIyIFBNJmhhc2hfdmFsdWU9VWZ2MWRXbWF4ejlDYVZQbjlJSDFqdz09JnZhbGlkbWludXRlcz0x",
     "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
   },
   {
     "name": "K21 News",
     "link": "https://cdn5.mjunoon.tv:8087/web/K21News-116/playlist.m3u8",
     "logo": "https://www.mjunoon.tv/uploads/categories/new/K-21-news-mjunoon.png",
-    "cookie": "wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTkvMjAyNiAxMToxNDo1MyBBTSZoYXNoX3ZhbHVlPWo5MUJNV1graFZrWHBBR1hIbHkrV3c9PSZ2YWxpZG1pbnV0ZXM9MQ==",
+    "cookie": "wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTkvMjAyNiA0OjE2OjIzIFBNJmhhc2hfdmFsdWU9WDFpTlVmK2RRaStrQy96TWhFd3MzZz09JnZhbGlkbWludXRlcz0x",
     "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
   },
   {
     "name": "SEE TV",
     "link": "https://cdn5.mjunoon.tv:8087/web/SeeTV-156/playlist.m3u8",
     "logo": "https://www.mjunoon.tv/uploads/categories/new/SEE-Tv-mjunoon.png",
-    "cookie": "wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTkvMjAyNiAxMToxNDo1NCBBTSZoYXNoX3ZhbHVlPWsvenVrbXZONU85NkxzUCs2eHRpTlE9PSZ2YWxpZG1pbnV0ZXM9MQ==",
+    "cookie": "wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTkvMjAyNiA0OjE2OjI0IFBNJmhhc2hfdmFsdWU9dy9LeXZyZnFMMmNRM2pDMGhXZ2NOZz09JnZhbGlkbWludXRlcz0x",
     "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
   },
   {
     "name": "DW English",
     "link": "https://cdn5.mjunoon.tv:8087/web/DW-136-4A/playlist.m3u8",
     "logo": "https://www.mjunoon.tv/uploads/categories/new/DW-Logo-mjunoon.png",
-    "cookie": "wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTkvMjAyNiAxMToxNDo1NiBBTSZoYXNoX3ZhbHVlPTlXZnU3VjVIbE5FRlhNajRyT1Eyamc9PSZ2YWxpZG1pbnV0ZXM9MQ==",
+    "cookie": "wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTkvMjAyNiA0OjE2OjI1IFBNJmhhc2hfdmFsdWU9eU5jNkNOTGsrN2RNWGNyS2luSWx0Zz09JnZhbGlkbWludXRlcz0x",
     "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
   },
   {
     "name": "AVT Khyber TV",
     "link": "https://cdn5.mjunoon.tv:8087/web/AVTKhyber-114/playlist.m3u8",
     "logo": "https://www.mjunoon.tv/uploads/categories/new/Khaber-mjunoon.png",
-    "cookie": "wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTkvMjAyNiAxMToxNDo1NyBBTSZoYXNoX3ZhbHVlPXJLRTd1d1cweFFRcnhvbVpUZkdUbnc9PSZ2YWxpZG1pbnV0ZXM9MQ==",
+    "cookie": "wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTkvMjAyNiA0OjE2OjI3IFBNJmhhc2hfdmFsdWU9cnRlMUtLSFp5Tm8xN0QzZUxtbzM5Zz09JnZhbGlkbWludXRlcz0x",
     "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
   },
   {
     "name": "Kashish",
     "link": "https://cdn5.mjunoon.tv:8087/web/Kashish-150/playlist.m3u8",
     "logo": "https://www.mjunoon.tv/uploads/categories/new/Kashish-mjunoon.png",
-    "cookie": "wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTkvMjAyNiAxMToxNDo1OCBBTSZoYXNoX3ZhbHVlPTRBUnlnVWNVaE5WalV4NGxIL1B3Q1E9PSZ2YWxpZG1pbnV0ZXM9MQ==",
+    "cookie": "wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTkvMjAyNiA0OjE2OjI4IFBNJmhhc2hfdmFsdWU9WXJSUWljWlZUV3RHRE03YlNpN0Nldz09JnZhbGlkbWludXRlcz0x",
     "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
   },
   {
     "name": "Khyber News",
     "link": "https://cdn5.mjunoon.tv:8087/web/KhyberNews-160/playlist.m3u8",
     "logo": "https://www.mjunoon.tv/uploads/categories/new/Khabar-news-mjunoon.png",
-    "cookie": "wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTkvMjAyNiAxMToxNDo1OSBBTSZoYXNoX3ZhbHVlPWVRdDZvbVZHVDR0YWtwQjB1aGU1Mmc9PSZ2YWxpZG1pbnV0ZXM9MQ==",
+    "cookie": "wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTkvMjAyNiA0OjE2OjI5IFBNJmhhc2hfdmFsdWU9VWFaLzNKcUF1ZkRSREU1SzltWm9hQT09JnZhbGlkbWludXRlcz0x",
     "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
   },
   {
     "name": "KTN Entertainment",
     "link": "https://cdn5.mjunoon.tv:8087/web/KTN-149/playlist.m3u8",
     "logo": "https://www.mjunoon.tv/uploads/categories/new/KTN-mjunoon.png",
-    "cookie": "wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTkvMjAyNiAxMToxNTowMCBBTSZoYXNoX3ZhbHVlPWQ2eXU0UlhTblhLRW5TbWV6RVE3eGc9PSZ2YWxpZG1pbnV0ZXM9MQ==",
+    "cookie": "wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTkvMjAyNiA0OjE2OjMwIFBNJmhhc2hfdmFsdWU9Q2QzUDZabDB2RHFQMitUcVRhRW5SZz09JnZhbGlkbWludXRlcz0x",
     "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
   },
   {
     "name": "GNN",
     "link": "https://cdn5.mjunoon.tv:8087/web/gnnnews-181/playlist.m3u8",
     "logo": "https://www.mjunoon.tv/uploads/categories/new/gnn.png\r\n",
-    "cookie": "wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTkvMjAyNiAxMToxNTowMiBBTSZoYXNoX3ZhbHVlPWtqQ2tCbWIydkI1TXU0M0RuSkQ3ZXc9PSZ2YWxpZG1pbnV0ZXM9MQ==",
+    "cookie": "wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTkvMjAyNiA0OjE2OjMyIFBNJmhhc2hfdmFsdWU9c0hNbkZnZUJ6dEYyTzRuQmF4T1ZFUT09JnZhbGlkbWludXRlcz0x",
     "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
   },
   {
     "name": "Pashto1",
     "link": "https://cdn5.mjunoon.tv:8087/web/PASHTOTV-119/playlist.m3u8",
     "logo": "https://www.mjunoon.tv/uploads/categories/new/Pashto1-mjunoon.png",
-    "cookie": "wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTkvMjAyNiAxMToxNTowMyBBTSZoYXNoX3ZhbHVlPWFYZkJwSjJCeStRdENraThWUEtNL2c9PSZ2YWxpZG1pbnV0ZXM9MQ==",
+    "cookie": "wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTkvMjAyNiA0OjE2OjMzIFBNJmhhc2hfdmFsdWU9SHZ5enFsVS9hZGtQZ0lrTWpCM1dOQT09JnZhbGlkbWludXRlcz0x",
     "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
   },
   {
     "name": "Binoria Media ",
     "link": "https://cdn5.mjunoon.tv:8087/web/brlivetransmit/playlist.m3u8",
     "logo": "https://www.mjunoon.tv/uploads/categories/binoria_media.png",
-    "cookie": "wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTkvMjAyNiAxMToxNTowNCBBTSZoYXNoX3ZhbHVlPWtPUExLY0FaM3NGL3Q2K0NPWTVydnc9PSZ2YWxpZG1pbnV0ZXM9MQ==",
+    "cookie": "wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTkvMjAyNiA0OjE2OjM0IFBNJmhhc2hfdmFsdWU9MmtrNmNsa3RWMG5pVzVwVkY3c1huQT09JnZhbGlkbWludXRlcz0x",
     "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
   },
   {
     "name": "Apna TV",
     "link": "https://cdn5.mjunoon.tv:8087/web/ApnaChannel-134/playlist.m3u8",
     "logo": "https://www.mjunoon.tv/uploads/categories/new/Apna-mjunoon.png",
-    "cookie": "wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTkvMjAyNiAxMToxNTowNSBBTSZoYXNoX3ZhbHVlPUtJN2lORWJZT2J2U0twVzVGTjhhY2c9PSZ2YWxpZG1pbnV0ZXM9MQ==",
+    "cookie": "wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTkvMjAyNiA0OjE2OjM1IFBNJmhhc2hfdmFsdWU9OXhYTldDY3h6RitSTVNrMHc3Qnlidz09JnZhbGlkbWludXRlcz0x",
     "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
   },
   {
     "name": "Al Jazeera",
     "link": "https://cdn5.mjunoon.tv:8087/web/aljazeera-148/playlist.m3u8",
     "logo": "https://www.mjunoon.tv/uploads/categories/new/aljazeera-mjunoon.png",
-    "cookie": "wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTkvMjAyNiAxMToxNTowNiBBTSZoYXNoX3ZhbHVlPTFLODlCZDVJZkxXdU1VblRVY3ZMRlE9PSZ2YWxpZG1pbnV0ZXM9MQ==",
+    "cookie": "wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTkvMjAyNiA0OjE2OjM3IFBNJmhhc2hfdmFsdWU9WWhhV3dDTys3WGVCTGFxZGMvWUV5QT09JnZhbGlkbWludXRlcz0x",
     "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
   },
   {
     "name": "Afghan TV",
     "link": "https://cdn5.mjunoon.tv:8087/web/afghantv-154/playlist.m3u8",
     "logo": "https://www.mjunoon.tv/uploads/categories/new/Afghan-mjunoon.png",
-    "cookie": "wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTkvMjAyNiAxMToxNTowOCBBTSZoYXNoX3ZhbHVlPVFtTzQyNXVrTXRsdjh2ZlMxL21Ga2c9PSZ2YWxpZG1pbnV0ZXM9MQ==",
+    "cookie": "wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTkvMjAyNiA0OjE2OjM4IFBNJmhhc2hfdmFsdWU9Z0JqL3RmeGtObDRqak9IM2d6bDJJZz09JnZhbGlkbWludXRlcz0x",
     "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
   },
   {
     "name": "Waseb",
     "link": "https://cdn5.mjunoon.tv:8087/web/WASEB-130/playlist.m3u8",
     "logo": "https://www.mjunoon.tv/uploads/categories/new/Waseb-mjunoon.png",
-    "cookie": "wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTkvMjAyNiAxMToxNTowOSBBTSZoYXNoX3ZhbHVlPXRlMWNKeldrT21pZThjVjBWa0RsVEE9PSZ2YWxpZG1pbnV0ZXM9MQ==",
+    "cookie": "wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTkvMjAyNiA0OjE2OjM5IFBNJmhhc2hfdmFsdWU9aFNReTlQNDhVcDAwRi9uTGNWUGoyUT09JnZhbGlkbWludXRlcz0x",
     "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
   },
   {
     "name": "Kay2 TV",
     "link": "https://cdn5.mjunoon.tv:8087/web/KAY2-127/playlist.m3u8",
     "logo": "https://www.mjunoon.tv/uploads/categories/new/Kay2-mjunoon.png",
-    "cookie": "wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTkvMjAyNiAxMToxNToxMCBBTSZoYXNoX3ZhbHVlPUlJWlU5bWcvVkpYeERyUDd4L1Y5aXc9PSZ2YWxpZG1pbnV0ZXM9MQ==",
+    "cookie": "wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTkvMjAyNiA0OjE2OjQwIFBNJmhhc2hfdmFsdWU9a3V4a2xwc3pVWklFWHJCU0ZlLzJ6dz09JnZhbGlkbWludXRlcz0x",
     "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
   },
   {
     "name": "Animal Planet",
     "link": "https://cdn5.mjunoon.tv:8087/web/Animal-Planet-158-3/playlist.m3u8",
     "logo": "https://www.mjunoon.tv/uploads/categories/new/animal-planet-logo.png",
-    "cookie": "wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTkvMjAyNiAxMToxNToxMSBBTSZoYXNoX3ZhbHVlPS9rUldDUSs0VnFoamxHa3YxditpY3c9PSZ2YWxpZG1pbnV0ZXM9MQ==",
+    "cookie": "wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTkvMjAyNiA0OjE2OjQxIFBNJmhhc2hfdmFsdWU9Nks4MlJRRk80TDE1NmRVanhRSVBpZz09JnZhbGlkbWludXRlcz0x",
     "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
   },
   {
     "name": "Movie One",
     "link": "https://cdn5.mjunoon.tv:8087/web/movie-one-176/playlist.m3u8",
     "logo": "https://www.mjunoon.tv/uploads/categories/new/movie-one-mjunoon.png",
-    "cookie": "wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTkvMjAyNiAxMToxNToxMiBBTSZoYXNoX3ZhbHVlPTc2a2tGOWovQ2VQT2JTRTIzQ3g3SXc9PSZ2YWxpZG1pbnV0ZXM9MQ==",
+    "cookie": "wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTkvMjAyNiA0OjE2OjQzIFBNJmhhc2hfdmFsdWU9ZE1sWWpkOWFRNzhzSlBjTFBOem8zUT09JnZhbGlkbWludXRlcz0x",
     "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
   },
   {
     "name": "Time News",
     "link": "https://cdn5.mjunoon.tv:8087/web/time-news-172/playlist.m3u8",
     "logo": "https://www.mjunoon.tv/uploads/categories/new/times_news-mjunoon.png",
-    "cookie": "wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTkvMjAyNiAxMToxNToxNCBBTSZoYXNoX3ZhbHVlPWZIaXMxRVBZNDE0ZEZMTUd0amMrZWc9PSZ2YWxpZG1pbnV0ZXM9MQ==",
+    "cookie": "wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTkvMjAyNiA0OjE2OjQ0IFBNJmhhc2hfdmFsdWU9OENMeExWWlRSY2QxVkRlNkYwYUlDZz09JnZhbGlkbWludXRlcz0x",
     "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
   },
   {
     "name": "Champion TV",
     "link": "https://cdn5.mjunoon.tv:8087/web/champion-177/playlist.m3u8",
     "logo": "https://www.mjunoon.tv/uploads/categories/new/champion-tv-mjunoon.png",
-    "cookie": "wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTkvMjAyNiAxMToxNToxNSBBTSZoYXNoX3ZhbHVlPVVVNDY2eWIyY1FoUWRQa2pUY3BXOVE9PSZ2YWxpZG1pbnV0ZXM9MQ==",
+    "cookie": "wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTkvMjAyNiA0OjE2OjQ1IFBNJmhhc2hfdmFsdWU9MHJia2dHRmR0eEdBRUJmVi9wcTVtQT09JnZhbGlkbWludXRlcz0x",
     "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
   }
 ]
