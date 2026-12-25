@@ -1,7 +1,7 @@
 {
   "name": "Mjunoon.tv Playlist – Available in only Pakistan",
   "credit": "@kgkaku",
-  "generated_on": "2026-12-24 22:21:12",
+  "generated_on": "2026-12-25 03:54:40",
   "total_channels": 35,
   "active_channels": 35,
   "channels": [
@@ -9,7 +9,7 @@
       "name": "Madani Channel HD",
       "slug": "madani-channel-live",
       "logo": "https://www.mjunoon.tv/uploads/categories/new/Madni-TV-mjunoon.png",
-      "stream_url": "https://cdn5.mjunoon.tv:8087/web/Madni-121/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMjQvMjAyNiAxMDoyMDo0MSBQTSZoYXNoX3ZhbHVlPTV2citjREYvZDBEUTVpaEQ1RlZyeGc9PSZ2YWxpZG1pbnV0ZXM9MQ==",
+      "stream_url": "https://cdn5.mjunoon.tv:8087/web/Madni-121/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMjUvMjAyNiAzOjU0OjA5IEFNJmhhc2hfdmFsdWU9MWlkZFlqZjVhOXBNY2t3dTBsTjFVdz09JnZhbGlkbWludXRlcz0x",
       "views": "739.8K ",
       "status": "live"
     },
@@ -17,7 +17,7 @@
       "name": "Saudi Quran Makkah TV HD",
       "slug": "saudi-quran-makkah-tv-hd-live",
       "logo": "https://www.mjunoon.tv/uploads/categories/new/Quran-Tv-mjunoon.png",
-      "stream_url": "https://cdn5.mjunoon.tv:8087/web/SaudiQuran-142/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMjQvMjAyNiAxMDoyMDo0MiBQTSZoYXNoX3ZhbHVlPVgya1pnMVR0Y3F0RlFtU0FmR1hleHc9PSZ2YWxpZG1pbnV0ZXM9MQ==",
+      "stream_url": "https://cdn5.mjunoon.tv:8087/web/SaudiQuran-142/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMjUvMjAyNiAzOjU0OjEwIEFNJmhhc2hfdmFsdWU9Q2k0VzY1OXRzUDZBc281Sm1DSmQyZz09JnZhbGlkbWludXRlcz0x",
       "views": "421.5K ",
       "status": "live"
     },
@@ -25,7 +25,7 @@
       "name": "Saudi Sunnah Madinah TV HD",
       "slug": "saudi-sunnah-madinah-tv-hd-live",
       "logo": "https://www.mjunoon.tv/uploads/categories/new/Sunnah-TV-mjunoon.png",
-      "stream_url": "https://cdn5.mjunoon.tv:8087/web/SaudiSunnah-141/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMjQvMjAyNiAxMDoyMDo0MyBQTSZoYXNoX3ZhbHVlPXFwRjRJVWMzVWdNaG5sQnppMkVpcXc9PSZ2YWxpZG1pbnV0ZXM9MQ==",
+      "stream_url": "https://cdn5.mjunoon.tv:8087/web/SaudiSunnah-141/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMjUvMjAyNiAzOjU0OjExIEFNJmhhc2hfdmFsdWU9QmVraWdsZnFiKzZwQllSVEFMQnVGUT09JnZhbGlkbWludXRlcz0x",
       "views": "296.4K ",
       "status": "live"
     },
@@ -33,7 +33,7 @@
       "name": "TRT World",
       "slug": "trt-world-live",
       "logo": "https://www.mjunoon.tv/uploads/categories/new/TRT-World-mjunoon.png",
-      "stream_url": "https://cdn5.mjunoon.tv:8087/web/TRTENG-153/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMjQvMjAyNiAxMDoyMDo0NCBQTSZoYXNoX3ZhbHVlPUJUSXUrKzRHa2pUQzVEdTZtUXVZVHc9PSZ2YWxpZG1pbnV0ZXM9MQ==",
+      "stream_url": "https://cdn5.mjunoon.tv:8087/web/TRTENG-153/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMjUvMjAyNiAzOjU0OjEyIEFNJmhhc2hfdmFsdWU9YlE2ODV0Z0ErUzRVWlNaZU0vMXhTUT09JnZhbGlkbWludXRlcz0x",
       "views": "43.1K ",
       "status": "live"
     },
@@ -41,7 +41,7 @@
       "name": "Samaa TV",
       "slug": "samaa-tv-live",
       "logo": "https://www.mjunoon.tv/uploads/categories/new/samaa-tv-mjunoon.png",
-      "stream_url": "https://cdn5.mjunoon.tv:8087/web/SAMAA-173/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMjQvMjAyNiAxMDoyMDo0NSBQTSZoYXNoX3ZhbHVlPURrZlZYenB2T0Zmajh6VzlRTlMwZmc9PSZ2YWxpZG1pbnV0ZXM9MQ==",
+      "stream_url": "https://cdn5.mjunoon.tv:8087/web/SAMAA-173/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMjUvMjAyNiAzOjU0OjEzIEFNJmhhc2hfdmFsdWU9eUZ0bkFwc3QxamlmRGprT090SzIyZz09JnZhbGlkbWludXRlcz0x",
       "views": "2.4M ",
       "status": "live"
     },
@@ -49,7 +49,7 @@
       "name": "KTN News",
       "slug": "ktn-news-live",
       "logo": "https://www.mjunoon.tv/uploads/categories/new/KTN-news-mjunoon.png",
-      "stream_url": "https://cdn5.mjunoon.tv:8087/web/KTNNews-151/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMjQvMjAyNiAxMDoyMDo0NSBQTSZoYXNoX3ZhbHVlPURrZlZYenB2T0Zmajh6VzlRTlMwZmc9PSZ2YWxpZG1pbnV0ZXM9MQ==",
+      "stream_url": "https://cdn5.mjunoon.tv:8087/web/KTNNews-151/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMjUvMjAyNiAzOjU0OjE0IEFNJmhhc2hfdmFsdWU9MW1xb3ZxbW1QeGM1d1NHTjlJc2pSQT09JnZhbGlkbWludXRlcz0x",
       "views": "699K ",
       "status": "live"
     },
@@ -57,7 +57,7 @@
       "name": "Cartoon Network",
       "slug": "cartoon-network-live",
       "logo": "https://www.mjunoon.tv/uploads/categories/new/cartoon-network-logo-mjunoon.png",
-      "stream_url": "https://cdn5.mjunoon.tv:8087/web/cartoon-network-87/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMjQvMjAyNiAxMDoyMDo0NiBQTSZoYXNoX3ZhbHVlPUhtTkFiWnFld3ltZ1RuRlBpSnJiSUE9PSZ2YWxpZG1pbnV0ZXM9MQ==",
+      "stream_url": "https://cdn5.mjunoon.tv:8087/web/cartoon-network-87/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMjUvMjAyNiAzOjU0OjE0IEFNJmhhc2hfdmFsdWU9MW1xb3ZxbW1QeGM1d1NHTjlJc2pSQT09JnZhbGlkbWludXRlcz0x",
       "views": "643.1K ",
       "status": "live"
     },
@@ -65,7 +65,7 @@
       "name": "Abb Takk News",
       "slug": "abb-takk-news-live",
       "logo": "https://www.mjunoon.tv/uploads/categories/new/Abb-Takk-mjunoon.png",
-      "stream_url": "https://cdn5.mjunoon.tv:8087/web/AbbTakNews-133/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMjQvMjAyNiAxMDoyMDo0NyBQTSZoYXNoX3ZhbHVlPXFYRkVFVTJSenFMWDZjb2VHVG5YT0E9PSZ2YWxpZG1pbnV0ZXM9MQ==",
+      "stream_url": "https://cdn5.mjunoon.tv:8087/web/AbbTakNews-133/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMjUvMjAyNiAzOjU0OjE1IEFNJmhhc2hfdmFsdWU9WFRRMGZGYlp5bnVXaVhYdklCQWUzUT09JnZhbGlkbWludXRlcz0x",
       "views": "601.9K ",
       "status": "live"
     },
@@ -73,7 +73,7 @@
       "name": "ABN NEWS",
       "slug": "abn-news-live",
       "logo": "https://www.mjunoon.tv/uploads/categories/new/abn-news-live-mjunoon.png",
-      "stream_url": "https://cdn5.mjunoon.tv:8087/web/ABN-161/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMjQvMjAyNiAxMDoyMDo0OCBQTSZoYXNoX3ZhbHVlPWhNdmgwdExzTi95eUZzVEwrMUhpdnc9PSZ2YWxpZG1pbnV0ZXM9MQ==",
+      "stream_url": "https://cdn5.mjunoon.tv:8087/web/ABN-161/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMjUvMjAyNiAzOjU0OjE2IEFNJmhhc2hfdmFsdWU9MXFWTzVCREFvVjBFRzd5QW1YTEwyUT09JnZhbGlkbWludXRlcz0x",
       "views": "587.9K ",
       "status": "live"
     },
@@ -81,7 +81,7 @@
       "name": "News One",
       "slug": "news-one-live",
       "logo": "https://www.mjunoon.tv/uploads/categories/new/News-one-mjunoon.png",
-      "stream_url": "https://cdn5.mjunoon.tv:8087/web/NEWS1-128/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMjQvMjAyNiAxMDoyMDo0OSBQTSZoYXNoX3ZhbHVlPTIzQjV2VnZXaFRqTHNWdnJkZDMrUmc9PSZ2YWxpZG1pbnV0ZXM9MQ==",
+      "stream_url": "https://cdn5.mjunoon.tv:8087/web/NEWS1-128/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMjUvMjAyNiAzOjU0OjE3IEFNJmhhc2hfdmFsdWU9aWVsR2FtZnRSTDlYa1RJUzhLTkUzUT09JnZhbGlkbWludXRlcz0x",
       "views": "549.5K ",
       "status": "live"
     },
@@ -89,7 +89,7 @@
       "name": "Lahore Rang News",
       "slug": "lahore-rang-news-live",
       "logo": "https://www.mjunoon.tv/uploads/categories/new/Lahore-Rang-mjunoon.png",
-      "stream_url": "https://cdn5.mjunoon.tv:8087/web/lhrrang-179/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMjQvMjAyNiAxMDoyMDo1MCBQTSZoYXNoX3ZhbHVlPTVoZkgwb0pXdlU5bmFUMk9hMzV3aFE9PSZ2YWxpZG1pbnV0ZXM9MQ==",
+      "stream_url": "https://cdn5.mjunoon.tv:8087/web/lhrrang-179/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMjUvMjAyNiAzOjU0OjE4IEFNJmhhc2hfdmFsdWU9L1dZWEQvNmpuWWpqVUo4Z2crZ05VUT09JnZhbGlkbWludXRlcz0x",
       "views": "530.3K ",
       "status": "live"
     },
@@ -97,7 +97,7 @@
       "name": "NEO News",
       "slug": "neo-tv-live",
       "logo": "https://www.mjunoon.tv/uploads/categories/new/Neo-News-logo-mjunoon.png",
-      "stream_url": "https://cdn5.mjunoon.tv:8087/web/Neo-110/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMjQvMjAyNiAxMDoyMDo1MSBQTSZoYXNoX3ZhbHVlPU1pQkF1Q0ttbk1uRzdlSlUvSVNPclE9PSZ2YWxpZG1pbnV0ZXM9MQ==",
+      "stream_url": "https://cdn5.mjunoon.tv:8087/web/Neo-110/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMjUvMjAyNiAzOjU0OjE5IEFNJmhhc2hfdmFsdWU9WUo2VGlMMnBLL1RHeVU2VnNzNnphUT09JnZhbGlkbWludXRlcz0x",
       "views": "518.6K ",
       "status": "live"
     },
@@ -105,7 +105,7 @@
       "name": "CNN News",
       "slug": "cnn-news-live",
       "logo": "https://www.mjunoon.tv/uploads/categories/new/cnn-news-logo-mjunoon.png",
-      "stream_url": "https://cdn5.mjunoon.tv:8087/web/cnn-86/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMjQvMjAyNiAxMDoyMDo1MiBQTSZoYXNoX3ZhbHVlPXc3aFN1aVdJUEhEbmF6ZSs3dUMzRGc9PSZ2YWxpZG1pbnV0ZXM9MQ==",
+      "stream_url": "https://cdn5.mjunoon.tv:8087/web/cnn-86/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMjUvMjAyNiAzOjU0OjIwIEFNJmhhc2hfdmFsdWU9TXRNbC9scHBXdXZJVW5CYnNJUmdHdz09JnZhbGlkbWludXRlcz0x",
       "views": "492.7K ",
       "status": "live"
     },
@@ -113,7 +113,7 @@
       "name": "8XM",
       "slug": "8xm-live",
       "logo": "https://www.mjunoon.tv/uploads/categories/new/8xm-mjunoon.png",
-      "stream_url": "https://cdn5.mjunoon.tv:8087/web/8XM-131/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMjQvMjAyNiAxMDoyMDo1MyBQTSZoYXNoX3ZhbHVlPTZvRDJIRDhIL1czU3pjanZDRG5hTkE9PSZ2YWxpZG1pbnV0ZXM9MQ==",
+      "stream_url": "https://cdn5.mjunoon.tv:8087/web/8XM-131/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMjUvMjAyNiAzOjU0OjIxIEFNJmhhc2hfdmFsdWU9ZG9OUGVCYXB5WjZaU0JZN0xiWG4yUT09JnZhbGlkbWludXRlcz0x",
       "views": "482.9K ",
       "status": "live"
     },
@@ -121,7 +121,7 @@
       "name": "TV One",
       "slug": "tv-one-live",
       "logo": "https://www.mjunoon.tv/uploads/categories/new/Tvone-mjunoon.png",
-      "stream_url": "https://cdn5.mjunoon.tv:8087/web/TV1-129/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMjQvMjAyNiAxMDoyMDo1NCBQTSZoYXNoX3ZhbHVlPUxMNHFzdWdBNkswcG1BTHNtRnBKRmc9PSZ2YWxpZG1pbnV0ZXM9MQ==",
+      "stream_url": "https://cdn5.mjunoon.tv:8087/web/TV1-129/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMjUvMjAyNiAzOjU0OjIyIEFNJmhhc2hfdmFsdWU9STVNSzJwalJrRGpWSnZxdlN1SGRKUT09JnZhbGlkbWludXRlcz0x",
       "views": "468.6K ",
       "status": "live"
     },
@@ -129,7 +129,7 @@
       "name": "Jalwa TV",
       "slug": "jalwa-tv-live",
       "logo": "https://www.mjunoon.tv/uploads/categories/new/Jalwa-mjunoon.png",
-      "stream_url": "https://cdn5.mjunoon.tv:8087/web/JalwaTV-135/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMjQvMjAyNiAxMDoyMDo1NSBQTSZoYXNoX3ZhbHVlPUZ5N0MvYU9kMmkwODlmNmpJU3BQQ3c9PSZ2YWxpZG1pbnV0ZXM9MQ==",
+      "stream_url": "https://cdn5.mjunoon.tv:8087/web/JalwaTV-135/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMjUvMjAyNiAzOjU0OjIzIEFNJmhhc2hfdmFsdWU9Y3NkWERHbXFoUDN2MVI1am44dTNxdz09JnZhbGlkbWludXRlcz0x",
       "views": "417.4K ",
       "status": "live"
     },
@@ -137,7 +137,7 @@
       "name": "K21 News",
       "slug": "k21-news-live",
       "logo": "https://www.mjunoon.tv/uploads/categories/new/K-21-news-mjunoon.png",
-      "stream_url": "https://cdn5.mjunoon.tv:8087/web/K21News-116/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMjQvMjAyNiAxMDoyMDo1NSBQTSZoYXNoX3ZhbHVlPUZ5N0MvYU9kMmkwODlmNmpJU3BQQ3c9PSZ2YWxpZG1pbnV0ZXM9MQ==",
+      "stream_url": "https://cdn5.mjunoon.tv:8087/web/K21News-116/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMjUvMjAyNiAzOjU0OjI0IEFNJmhhc2hfdmFsdWU9THR3cUs1SWlxbUZ4WWl1RzlLZDBkdz09JnZhbGlkbWludXRlcz0x",
       "views": "391K ",
       "status": "live"
     },
@@ -145,7 +145,7 @@
       "name": "SEE TV",
       "slug": "see-tv-live",
       "logo": "https://www.mjunoon.tv/uploads/categories/new/SEE-Tv-mjunoon.png",
-      "stream_url": "https://cdn5.mjunoon.tv:8087/web/SeeTV-156/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMjQvMjAyNiAxMDoyMDo1NiBQTSZoYXNoX3ZhbHVlPTdKbUxtK0tHVjJPbXJqd3pRYi9MOUE9PSZ2YWxpZG1pbnV0ZXM9MQ==",
+      "stream_url": "https://cdn5.mjunoon.tv:8087/web/SeeTV-156/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMjUvMjAyNiAzOjU0OjI0IEFNJmhhc2hfdmFsdWU9THR3cUs1SWlxbUZ4WWl1RzlLZDBkdz09JnZhbGlkbWludXRlcz0x",
       "views": "369.8K ",
       "status": "live"
     },
@@ -153,7 +153,7 @@
       "name": "DW English",
       "slug": "DW-english-live",
       "logo": "https://www.mjunoon.tv/uploads/categories/new/DW-Logo-mjunoon.png",
-      "stream_url": "https://cdn5.mjunoon.tv:8087/web/DW-136-4A/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMjQvMjAyNiAxMDoyMDo1NyBQTSZoYXNoX3ZhbHVlPU1mQ0dPdHIvbWdwYlJOeklPbDF0b0E9PSZ2YWxpZG1pbnV0ZXM9MQ==",
+      "stream_url": "https://cdn5.mjunoon.tv:8087/web/DW-136-4A/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMjUvMjAyNiAzOjU0OjI1IEFNJmhhc2hfdmFsdWU9Y1dyL3JUOFJ4TEQ1eWo4dkQ1YjlFZz09JnZhbGlkbWludXRlcz0x",
       "views": "357.8K ",
       "status": "live"
     },
@@ -161,7 +161,7 @@
       "name": "AVT Khyber TV",
       "slug": "avt-khyber-tv-live",
       "logo": "https://www.mjunoon.tv/uploads/categories/new/Khaber-mjunoon.png",
-      "stream_url": "https://cdn5.mjunoon.tv:8087/web/AVTKhyber-114/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMjQvMjAyNiAxMDoyMDo1OCBQTSZoYXNoX3ZhbHVlPVZWMEEvb0l0bnVpL2R5R0VQKys4YVE9PSZ2YWxpZG1pbnV0ZXM9MQ==",
+      "stream_url": "https://cdn5.mjunoon.tv:8087/web/AVTKhyber-114/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMjUvMjAyNiAzOjU0OjI2IEFNJmhhc2hfdmFsdWU9L1FwU2hlRmJ1aVZwbzBmTlNRVktWQT09JnZhbGlkbWludXRlcz0x",
       "views": "355.9K ",
       "status": "live"
     },
@@ -169,7 +169,7 @@
       "name": "Kashish",
       "slug": "kashish-live",
       "logo": "https://www.mjunoon.tv/uploads/categories/new/Kashish-mjunoon.png",
-      "stream_url": "https://cdn5.mjunoon.tv:8087/web/Kashish-150/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMjQvMjAyNiAxMDoyMDo1OSBQTSZoYXNoX3ZhbHVlPVcwa2xJdVZGa0JNcCtVMXhLa1FMV3c9PSZ2YWxpZG1pbnV0ZXM9MQ==",
+      "stream_url": "https://cdn5.mjunoon.tv:8087/web/Kashish-150/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMjUvMjAyNiAzOjU0OjI3IEFNJmhhc2hfdmFsdWU9K3VRTTBSajVuaUFMUHRrVS9oYmRlZz09JnZhbGlkbWludXRlcz0x",
       "views": "350.7K ",
       "status": "live"
     },
@@ -177,7 +177,7 @@
       "name": "Khyber News",
       "slug": "khyber-news-live",
       "logo": "https://www.mjunoon.tv/uploads/categories/new/Khabar-news-mjunoon.png",
-      "stream_url": "https://cdn5.mjunoon.tv:8087/web/KhyberNews-160/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMjQvMjAyNiAxMDoyMTowMCBQTSZoYXNoX3ZhbHVlPXkxWlZKQ1VsS0RXRFdsN2gzTEcxMXc9PSZ2YWxpZG1pbnV0ZXM9MQ==",
+      "stream_url": "https://cdn5.mjunoon.tv:8087/web/KhyberNews-160/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMjUvMjAyNiAzOjU0OjI4IEFNJmhhc2hfdmFsdWU9c3JxUGpWRHJUYUplazFNVW52NncwUT09JnZhbGlkbWludXRlcz0x",
       "views": "338.9K ",
       "status": "live"
     },
@@ -185,7 +185,7 @@
       "name": "KTN Entertainment",
       "slug": "ktn-entertainment-live",
       "logo": "https://www.mjunoon.tv/uploads/categories/new/KTN-mjunoon.png",
-      "stream_url": "https://cdn5.mjunoon.tv:8087/web/KTN-149/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMjQvMjAyNiAxMDoyMTowMSBQTSZoYXNoX3ZhbHVlPTlkclpoS3ZEZ2FxYkRVOXJ3SUlYTWc9PSZ2YWxpZG1pbnV0ZXM9MQ==",
+      "stream_url": "https://cdn5.mjunoon.tv:8087/web/KTN-149/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMjUvMjAyNiAzOjU0OjI5IEFNJmhhc2hfdmFsdWU9bnEwMDFsczRGQlUwOFFuME1ZVWlCQT09JnZhbGlkbWludXRlcz0x",
       "views": "320.6K ",
       "status": "live"
     },
@@ -193,7 +193,7 @@
       "name": "GNN",
       "slug": "gnn-live",
       "logo": "https://www.mjunoon.tv/uploads/categories/new/gnn.png\r\n",
-      "stream_url": "https://cdn5.mjunoon.tv:8087/web/gnnnews-181/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMjQvMjAyNiAxMDoyMTowMiBQTSZoYXNoX3ZhbHVlPXIxN0tCaGxEY3hHSVJCRS9HQmhLS3c9PSZ2YWxpZG1pbnV0ZXM9MQ==",
+      "stream_url": "https://cdn5.mjunoon.tv:8087/web/gnnnews-181/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMjUvMjAyNiAzOjU0OjMwIEFNJmhhc2hfdmFsdWU9OUtkU084ZDBseFMraE5QaFRuU3ZBQT09JnZhbGlkbWludXRlcz0x",
       "views": "305.9K ",
       "status": "live"
     },
@@ -201,7 +201,7 @@
       "name": "Pashto1",
       "slug": "pashto1-live",
       "logo": "https://www.mjunoon.tv/uploads/categories/new/Pashto1-mjunoon.png",
-      "stream_url": "https://cdn5.mjunoon.tv:8087/web/PASHTOTV-119/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMjQvMjAyNiAxMDoyMTowMyBQTSZoYXNoX3ZhbHVlPStHcHY4Nnk5bTAzanZvaHhsVWhkTnc9PSZ2YWxpZG1pbnV0ZXM9MQ==",
+      "stream_url": "https://cdn5.mjunoon.tv:8087/web/PASHTOTV-119/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMjUvMjAyNiAzOjU0OjMxIEFNJmhhc2hfdmFsdWU9WGZUdnZFdTloWHM0VndVSHVOcTBHQT09JnZhbGlkbWludXRlcz0x",
       "views": "299K ",
       "status": "live"
     },
@@ -209,7 +209,7 @@
       "name": "Binoria Media ",
       "slug": "binoria-media-live",
       "logo": "https://www.mjunoon.tv/uploads/categories/binoria_media.png",
-      "stream_url": "https://cdn5.mjunoon.tv:8087/web/brlivetransmit/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMjQvMjAyNiAxMDoyMTowNCBQTSZoYXNoX3ZhbHVlPWN0NlhBQlZrWmg4R0NzTDE3VjJFcUE9PSZ2YWxpZG1pbnV0ZXM9MQ==",
+      "stream_url": "https://cdn5.mjunoon.tv:8087/web/brlivetransmit/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMjUvMjAyNiAzOjU0OjMyIEFNJmhhc2hfdmFsdWU9cmlNN25CUWNJYlJmK2hkTzErQTh0QT09JnZhbGlkbWludXRlcz0x",
       "views": "293.3K ",
       "status": "live"
     },
@@ -217,7 +217,7 @@
       "name": "Apna TV",
       "slug": "apna-tv-live",
       "logo": "https://www.mjunoon.tv/uploads/categories/new/Apna-mjunoon.png",
-      "stream_url": "https://cdn5.mjunoon.tv:8087/web/ApnaChannel-134/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMjQvMjAyNiAxMDoyMTowNCBQTSZoYXNoX3ZhbHVlPWN0NlhBQlZrWmg4R0NzTDE3VjJFcUE9PSZ2YWxpZG1pbnV0ZXM9MQ==",
+      "stream_url": "https://cdn5.mjunoon.tv:8087/web/ApnaChannel-134/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMjUvMjAyNiAzOjU0OjMyIEFNJmhhc2hfdmFsdWU9cmlNN25CUWNJYlJmK2hkTzErQTh0QT09JnZhbGlkbWludXRlcz0x",
       "views": "275.4K ",
       "status": "live"
     },
@@ -225,7 +225,7 @@
       "name": "Al Jazeera",
       "slug": "al-jazeera-live",
       "logo": "https://www.mjunoon.tv/uploads/categories/new/aljazeera-mjunoon.png",
-      "stream_url": "https://cdn5.mjunoon.tv:8087/web/aljazeera-148/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMjQvMjAyNiAxMDoyMTowNSBQTSZoYXNoX3ZhbHVlPXRvOUR5SE4yQVkvRFNRTUcxSHJIeEE9PSZ2YWxpZG1pbnV0ZXM9MQ==",
+      "stream_url": "https://cdn5.mjunoon.tv:8087/web/aljazeera-148/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMjUvMjAyNiAzOjU0OjMzIEFNJmhhc2hfdmFsdWU9VmJobWFCSlZncktrWDJzRFFqZldyUT09JnZhbGlkbWludXRlcz0x",
       "views": "247K ",
       "status": "live"
     },
@@ -233,7 +233,7 @@
       "name": "Afghan TV",
       "slug": "afghan-tv-live",
       "logo": "https://www.mjunoon.tv/uploads/categories/new/Afghan-mjunoon.png",
-      "stream_url": "https://cdn5.mjunoon.tv:8087/web/afghantv-154/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMjQvMjAyNiAxMDoyMTowNiBQTSZoYXNoX3ZhbHVlPVRoaEJTUjYrTXdWK2hvcmdYOVBxbFE9PSZ2YWxpZG1pbnV0ZXM9MQ==",
+      "stream_url": "https://cdn5.mjunoon.tv:8087/web/afghantv-154/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMjUvMjAyNiAzOjU0OjM0IEFNJmhhc2hfdmFsdWU9b1Bwb05idmUrVGhhYU0ySmFkV2lzZz09JnZhbGlkbWludXRlcz0x",
       "views": "240.3K ",
       "status": "live"
     },
@@ -241,7 +241,7 @@
       "name": "Waseb",
       "slug": "waseb-live",
       "logo": "https://www.mjunoon.tv/uploads/categories/new/Waseb-mjunoon.png",
-      "stream_url": "https://cdn5.mjunoon.tv:8087/web/WASEB-130/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMjQvMjAyNiAxMDoyMTowNyBQTSZoYXNoX3ZhbHVlPU50WGJJMlhLbzlDR0pOWGNFTDBWdHc9PSZ2YWxpZG1pbnV0ZXM9MQ==",
+      "stream_url": "https://cdn5.mjunoon.tv:8087/web/WASEB-130/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMjUvMjAyNiAzOjU0OjM1IEFNJmhhc2hfdmFsdWU9a3gzSjAyNi9leU9hRUgycytNVmhqUT09JnZhbGlkbWludXRlcz0x",
       "views": "223.2K ",
       "status": "live"
     },
@@ -249,7 +249,7 @@
       "name": "Kay2 TV",
       "slug": "kay2-tv-live",
       "logo": "https://www.mjunoon.tv/uploads/categories/new/Kay2-mjunoon.png",
-      "stream_url": "https://cdn5.mjunoon.tv:8087/web/KAY2-127/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMjQvMjAyNiAxMDoyMTowOCBQTSZoYXNoX3ZhbHVlPUVJakcwNXFTM0lqWHNEQ3dXUXpNenc9PSZ2YWxpZG1pbnV0ZXM9MQ==",
+      "stream_url": "https://cdn5.mjunoon.tv:8087/web/KAY2-127/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMjUvMjAyNiAzOjU0OjM2IEFNJmhhc2hfdmFsdWU9TVBlSmMzci82RktkcWFyb1A5Z0Mzdz09JnZhbGlkbWludXRlcz0x",
       "views": "220.6K ",
       "status": "live"
     },
@@ -257,7 +257,7 @@
       "name": "Animal Planet",
       "slug": "animal-planet-live",
       "logo": "https://www.mjunoon.tv/uploads/categories/new/animal-planet-logo.png",
-      "stream_url": "https://cdn5.mjunoon.tv:8087/web/Animal-Planet-158-3/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMjQvMjAyNiAxMDoyMTowOSBQTSZoYXNoX3ZhbHVlPWlMdjErMDRLQ2wyaFdENlRkU2FTbnc9PSZ2YWxpZG1pbnV0ZXM9MQ==",
+      "stream_url": "https://cdn5.mjunoon.tv:8087/web/Animal-Planet-158-3/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMjUvMjAyNiAzOjU0OjM3IEFNJmhhc2hfdmFsdWU9R0NVVnB3ZGwyNXhtYmZoS3lYaDNVZz09JnZhbGlkbWludXRlcz0x",
       "views": "160.5K ",
       "status": "live"
     },
@@ -265,7 +265,7 @@
       "name": "Movie One",
       "slug": "movie-one-live",
       "logo": "https://www.mjunoon.tv/uploads/categories/new/movie-one-mjunoon.png",
-      "stream_url": "https://cdn5.mjunoon.tv:8087/web/movie-one-176/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMjQvMjAyNiAxMDoyMToxMCBQTSZoYXNoX3ZhbHVlPVFwQ0xaSWxxOEMxekdVT0xBdm15T3c9PSZ2YWxpZG1pbnV0ZXM9MQ==",
+      "stream_url": "https://cdn5.mjunoon.tv:8087/web/movie-one-176/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMjUvMjAyNiAzOjU0OjM4IEFNJmhhc2hfdmFsdWU9S0JKTytMQ3dGUlRqYkhITm16enJnZz09JnZhbGlkbWludXRlcz0x",
       "views": "114.2K ",
       "status": "live"
     },
@@ -273,7 +273,7 @@
       "name": "Time News",
       "slug": "time-news-live",
       "logo": "https://www.mjunoon.tv/uploads/categories/new/times_news-mjunoon.png",
-      "stream_url": "https://cdn5.mjunoon.tv:8087/web/time-news-172/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMjQvMjAyNiAxMDoyMToxMSBQTSZoYXNoX3ZhbHVlPW01Tkl6dGVWNnVCcDdqeU5UWjU0Q2c9PSZ2YWxpZG1pbnV0ZXM9MQ==",
+      "stream_url": "https://cdn5.mjunoon.tv:8087/web/time-news-172/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMjUvMjAyNiAzOjU0OjM5IEFNJmhhc2hfdmFsdWU9OEVHdzJLMjd0bXVoVWhlVHJ5T29qZz09JnZhbGlkbWludXRlcz0x",
       "views": "81.3K ",
       "status": "live"
     },
@@ -281,7 +281,7 @@
       "name": "Champion TV",
       "slug": "champion-tv-live",
       "logo": "https://www.mjunoon.tv/uploads/categories/new/champion-tv-mjunoon.png",
-      "stream_url": "https://cdn5.mjunoon.tv:8087/web/champion-177/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMjQvMjAyNiAxMDoyMToxMiBQTSZoYXNoX3ZhbHVlPWNTWU8vNGlYS3RvUHV3cjVaRUNGSGc9PSZ2YWxpZG1pbnV0ZXM9MQ==",
+      "stream_url": "https://cdn5.mjunoon.tv:8087/web/champion-177/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMjUvMjAyNiAzOjU0OjQwIEFNJmhhc2hfdmFsdWU9SnBtTWlSdEd0T08wa1Y4andPU3F4Zz09JnZhbGlkbWludXRlcz0x",
       "views": "76K ",
       "status": "live"
     }
